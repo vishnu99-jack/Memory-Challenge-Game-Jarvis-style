@@ -1,0 +1,48 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Memory Game</title>
+        <link rel="stylesheet" href="Memory.css">
+        <script src="Memory.js" defer></script>
+        
+    </head>
+    <body>
+        <div class="intro-bg"></div>
+        
+
+            <div class="welcome">
+                <div class="jarvis">Hello, I am JARVIS</div>
+                <p class="hint">Click the <strong>Welcome</strong> button to activate the system.</p>
+                <button id="welcome-btn">Welcome</button>
+            </div>
+
+    <main class="intro-app">
+        <div class="circle-border">
+             <svg  class="circle-svg" width="620" height="620">
+                <circle cx="310" cy="310" r="280"></circle>
+             </svg>     
+
+            <div class="glass-card">
+               <h1 id="intro-title"><span class="accent">MEMORY CHALLENGE</span></h1>
+               <div class="logo" id="logo">J</div>
+               <button id="start-btn">Start game</button> 
+               <p class="credits">Press Start to continue</p>
+            </div>
+
+         </div>
+            
+    </main>
+        
+        
+        <audio src="jarvis-147563.mp3" id="introSound" preload="auto"></audio>
+        <audio id="accentSound" src="accent.mp3.mp3" preload="auto"></audio>
+        <audio id="logoSound" src="accent.mp3.mp3" preload="auto"></audio>
+        <audio id="btnSound" src="accent.mp3.mp3" preload="auto"></audio>
+        <audio id="creditSound" src="accent.mp3.mp3" preload="auto"></audio>
+        <audio id="ringSound" src="ringSound.wav" preload="auto"></audio>
+        <audio id="song" src="iron_man_suits_up.mp3" preload="auto"></audio>
+        <video src="MemoryVideo1web.mp4" class="video 1" id="vid1"  playsinline  preload="auto"></video>
+        <video src="Memoryvideo2(web).mp4" class="video 2" id="vid2" playsinline  preload="auto"></video>
+    </body>
+    </html>
